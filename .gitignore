@@ -1,0 +1,5 @@
+
+realtime-friend-call-assistant/.env
+realtime-friend-call-assistant/.venv/
+realtime-friend-call-assistant/**/__pycache__/
+realtime-friend-call-assistant/audio/

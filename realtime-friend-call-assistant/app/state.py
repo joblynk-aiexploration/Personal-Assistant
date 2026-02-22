@@ -1,0 +1,9 @@
+from enum import Enum
+
+
+class TurnState(str, Enum):
+    LISTENING = "LISTENING"
+    USER_SPEAKING = "USER_SPEAKING"
+    THINKING = "THINKING"
+    ASSISTANT_SPEAKING = "ASSISTANT_SPEAKING"
+    BARGE_IN = "BARGE_IN"
